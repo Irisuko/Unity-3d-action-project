@@ -41,8 +41,8 @@
 1. 克隆仓库并进入项目目录：
 
    ```bash
-   git clone git@github.com:Irisuko/unity-3d-action-course-project.git
-   cd unity-3d-action-course-project
+   git clone git@github.com:Irisuko/Unity-3d-action-project.git
+   cd Unity-3d-action-project
    ```
 
 2. 在 Unity Hub 中选择 **Open / 添加已有项目**，打开仓库根目录。
