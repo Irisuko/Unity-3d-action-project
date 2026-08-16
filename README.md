@@ -41,7 +41,7 @@
 1. 克隆仓库并进入项目目录：
 
    ```bash
-   git clone <repository-url>
+   git clone git@github.com:Irisuko/unity-3d-action-course-project.git
    cd unity-3d-action-course-project
    ```
 
@@ -85,4 +85,3 @@ ProjectSettings/    # Unity 项目与构建设置
 ## 说明
 
 本项目用于 Unity 课程设计与学习展示。`Library`、`Temp`、`Logs`、IDE 工程文件和本地构建产物均通过 `.gitignore` 排除，克隆后由 Unity 自动重新生成。
-
